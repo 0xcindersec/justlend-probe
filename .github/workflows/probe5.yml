@@ -1,0 +1,30 @@
+name: probe5
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['probe5.py','.github/workflows/probe5.yml']
+permissions:
+  contents: write
+jobs:
+  probe5:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          mkdir -p /tmp/out
+          python3 probe5.py > /tmp/out/probe5.log 2>&1 || true
+          cp probe5_out.json /tmp/out/ 2>/dev/null || true
+          tail -c 100000 /tmp/out/probe5.log
+      - name: push data branch
+        run: |
+          git config user.email probe@users.noreply.github.com
+          git config user.name probe
+          git fetch origin
+          git checkout -B probe5-data
+          mkdir -p probe5_out && cp -r /tmp/out/. probe5_out/ || true
+          git add -A probe5_out
+          git commit -m "probe5 data $(date -u +%FT%TZ)" || true
+          git push -f origin probe5-data
