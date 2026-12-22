@@ -1,0 +1,12 @@
+TETm1bMH_comptroller_impl_LIVE {"addr": "TETm1bMHUm9135d5NmUgfkvqZQ4bk6DgWs", "https://apilist.tronscanapi.com_http": 200, "ts_keys": ["type", "count", "status", "data"], "ts_name": null, "ts_src_len": 0, "ts_verified": null, "ts_abi_len": 2}
+TUeNh9Bs_gov_impl_docs {"addr": "TUeNh9BsYK44XePmFAuKZWg2rJuU7bSt5u", "https://apilist.tronscanapi.com_http": 200, "ts_keys": ["type", "count", "status", "data"], "ts_name": null, "ts_src_len": 0, "ts_verified": null, "ts_abi_len": 2}
+TCiQTk_gov_impl_SCOPED {"addr": "TCiQTkxhzwSeXhRsNdHCvrxHRAvpjQn5Dt", "https://apilist.tronscanapi.com_http": 200, "ts_keys": ["type", "count", "status", "data"], "ts_name": null, "ts_src_len": 0, "ts_verified": null, "ts_abi_len": 2}
+TCtzg2_comptroller_SCOPED {"addr": "TCtzg2CQsAuLkSxrGjFGbHVwKvv95W9C8e", "https://apilist.tronscanapi.com_http": 200, "ts_keys": ["type", "count", "status", "data"], "ts_name": null, "ts_src_len": 0, "ts_verified": null, "ts_abi_len": 2}
+Traceback (most recent call last):
+  File "/home/runner/work/justlend-probe/justlend-probe/probe3.py", line 55, in <module>
+    st,body=get(host+'/api/contract?contract='+addr)
+            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/justlend-probe/justlend-probe/probe3.py", line 23, in get
+    return 0, str(last).encode()
+                  ^^^^
+UnboundLocalError: cannot access local variable 'last' where it is not associated with a value
