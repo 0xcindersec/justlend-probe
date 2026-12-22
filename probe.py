@@ -16,21 +16,29 @@ def word(addr): return evm(addr).rjust(64,'0')
 def wint(n): return hex(n)[2:].rjust(64,'0')
 
 API='https://api.trongrid.io'
+def _post(path, body):
+    for attempt in range(7):
+        try:
+            time.sleep(1.3)
+            req=urllib.request.Request(API+path, data=json.dumps(body).encode(), headers={'Content-Type':'application/json','Accept':'application/json'})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.status, json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503, 502):
+                time.sleep(4*(attempt+1)); continue
+            return e.code, {'err': 'HTTP '+str(e.code)}
+        except Exception as e:
+            time.sleep(2*(attempt+1))
+    return 0, {'err':'exhausted'}
 def const(contract, sel, param='', owner=None):
     body={"owner_address": owner or contract, "contract_address": contract, "function_selector": sel, "parameter": param, "visible": True}
-    req=urllib.request.Request(API+'/wallet/triggerconstantcontract', data=json.dumps(body).encode(), headers={'Content-Type':'application/json','Accept':'application/json'})
-    out={}
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            d=json.loads(r.read())
-        out['http']=r.status
-        out['result']=(d.get('result') or {})
-        out['constant_result']=d.get('constant_result')
-        out['transaction_ret']=d.get('transaction',{}).get('ret')
-        if not d.get('result',{}).get('result'):
-            out['raw']=json.dumps(d)[:600]
-    except Exception as e:
-        out['error']=repr(e)
+    status,d=_post('/wallet/triggerconstantcontract', body)
+    out={'http':status}
+    out['result']=(d.get('result') or {})
+    out['constant_result']=d.get('constant_result')
+    out['transaction_ret']=d.get('transaction',{}).get('ret')
+    if not d.get('result',{}).get('result'):
+        out['raw']=json.dumps(d)[:600]
     return out
 
 U='TGjYzgCyPobsNS9n6WcbdLVR9dH7mWqFx7'  # Unitroller
@@ -43,6 +51,14 @@ def log(k,v):
     out[k]=v; print(k, json.dumps(v)[:500])
 
 log('now', time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
+def _gc(name,addr):
+    status,d=_post('/wallet/getcontract', {"address":addr,"visible":True})
+    bc=d.get('bytecode','') if isinstance(d,dict) else ''
+    log('getcontract '+name, {'http':status,'name':d.get('name') if isinstance(d,dict) else None,'bytecode_len':len(bc),'bytecode_sha256':hashlib.sha256(bc.encode()).hexdigest() if bc else None})
+_gc('TETm1bMH','TETm1bMHUm9135d5NmUgfkvqZQ4bk6DgWs')
+_gc('TB23wYoj','TB23wYojvAsSx6gR8ebHiBqwSeABiBMPAr')
+_gc('Unitroller','TGjYzgCyPobsNS9n6WcbdLVR9dH7mWqFx7')
+
 log('comptrollerImplementation', const(U,'comptrollerImplementation()'))
 log('oracle', const(U,'oracle()'))
 log('liquidationIncentiveMantissa', const(U,'liquidationIncentiveMantissa()'))
@@ -75,13 +91,8 @@ log('jBTT.reserveFactorMantissa', const(J['jBTT'],'reserveFactorMantissa()'))
 log('jBTT.totalReserves', const(J['jBTT'],'totalReserves()'))
 # getcontract info for impl candidates
 for name,addr in [('TETm1bMH','TETm1bMHUm9135d5NmUgfkvqZQ4bk6DgWs'),('TB23wYoj','TB23wYojvAsSx6gR8ebHiBqwSeABiBMPAr'),('TCtzg2CQ','TCtzg2CQsAuLkSxrGjFGbHVwKvv95W9C8e')]:
-    try:
-        b=json.dumps({"address":addr,"visible":True}).encode()
-        req=urllib.request.Request(API+'/wallet/getcontract', data=b, headers={'Content-Type':'application/json'})
-        with urllib.request.urlopen(req, timeout=30) as r: d=json.loads(r.read())
-        bc=d.get('bytecode','')
-        log('getcontract '+name, {'keys':list(d.keys())[:8],'name':d.get('name'),'bytecode_len':len(bc),'bytecode_sha256':hashlib.sha256(bc.encode()).hexdigest() if bc else None})
-    except Exception as e:
-        log('getcontract '+name, {'error':repr(e)})
+    status,d=_post('/wallet/getcontract', {"address":addr,"visible":True})
+    bc=d.get('bytecode','') if isinstance(d,dict) else ''
+    log('getcontract '+name, {'http':status,'keys':list(d.keys())[:8] if isinstance(d,dict) else None,'name':d.get('name') if isinstance(d,dict) else None,'bytecode_len':len(bc),'bytecode_sha256':hashlib.sha256(bc.encode()).hexdigest() if bc else None})
 json.dump(out, open('probe_out.json','w'), indent=1)
 print('DONE')
