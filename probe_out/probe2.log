@@ -1,0 +1,206 @@
+now "2026-12-22T06:53:36Z"
+proxy.v1PriceOracle() {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000080d2f390957701fb7c80de8767203ea1673f83db"], "transaction_ret": [{}]}
+proxy.guardian() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000fa2f9124133d18da685b3d707098d9dada813e3"], "transaction_ret": [{}]}
+proxy.cEthAddress() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000002c7c9963111905d29eb8da37d28b0f53a7bb5c28"], "transaction_ret": [{}]}
+proxy.cUsdcAddress() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+proxy.cUsdtAddress() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+proxy.cSaiAddress() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+proxy.cDaiAddress() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+proxy.saiPrice() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+proxy.isPriceOracle() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+impl.poster() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000fa2f9124133d18da685b3d707098d9dada813e3"], "transaction_ret": [{}]}
+impl.paused() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.maxSwing() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000016345785d8a0000"], "transaction_ret": [{}]}
+impl.numBlocksPerPeriod() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000258"], "transaction_ret": [{}]}
+impl.anchorAdmin() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000322f877dc7232884af5fe894d056b12dc635eff9"], "transaction_ret": [{}]}
+impl.pendingAnchorAdmin() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.readers(address) addr1 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.readers(address) USDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.readers(address) BTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.readers(address) WBTC {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.anchors(address) addr1 {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.anchors(address) USDT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000243f700000000000000000000000000000000000000000ba993797641ccce65800000"], "transaction_ret": [{}]}
+impl.anchors(address) BTT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000243f70000000000000000000000000000000000000000000000000000000053ac49c0"], "transaction_ret": [{}]}
+impl.anchors(address) WBTC {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000243f7000000000000000000000000000000000000001459bd23a5c49a3a22c9e00000"], "transaction_ret": [{}]}
+impl.assetPrices addr1 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.assetPrices addr2 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+impl.assetPrices USDT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000ba993797641ccce65800000"], "transaction_ret": [{}]}
+impl.assetPrices USDD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000cd2acf492d800"], "transaction_ret": [{}]}
+impl.assetPrices BTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000053ac49c0"], "transaction_ret": [{}]}
+impl.assetPrices WBTC {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000001459bd23a5c49a3a22c9e00000"], "transaction_ret": [{}]}
+gov.implementation() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000ccda938a49c9ab6b0c302d4f7e42126e4821bfad"], "transaction_ret": [{}]}
+gov.admin() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000aa6f10960ed9f7fe44aacc3aa33dd8f7da108c23"], "transaction_ret": [{}]}
+gov.pendingAdmin() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+gov.proposalCount() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000002c"], "transaction_ret": [{}]}
+gov.votingPeriod() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000015180"], "transaction_ret": [{}]}
+gov.votingDelay() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+gov.proposalThreshold() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000a56fa5b99019a5c8000000"], "transaction_ret": [{}]}
+gov.quorumVotes() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000001f04ef12cb04cf158000000"], "transaction_ret": [{}]}
+gov.wjst() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000eeda4dfab78d92917f11df192f9b460715d7f67b"], "transaction_ret": [{}]}
+gov.timelock() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000aa6f10960ed9f7fe44aacc3aa33dd8f7da108c23"], "transaction_ret": [{}]}
+gov.whitelistGuardian() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+timelock.delay() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000002a300"], "transaction_ret": [{}]}
+timelock.GRACE_PERIOD() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000127500"], "transaction_ret": [{}]}
+timelock.admin() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000356db5ff7599825aff31a25f8177f390304c93b8"], "transaction_ret": [{}]}
+timelock.pendingAdmin() {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+wjst._owner() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000aa6f10960ed9f7fe44aacc3aa33dd8f7da108c23"], "transaction_ret": [{}]}
+wjst.jstAddress() {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000018fd0626daf3af02389aef3ed87db9c33f638ffa"], "transaction_ret": [{}]}
+wjst.governorAlpha() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000356db5ff7599825aff31a25f8177f390304c93b8"], "transaction_ret": [{}]}
+wjst.totalSupply() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000f829c754cd9495ea958000"], "transaction_ret": [{}]}
+wjst.totalLocked() {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000001f05018667b920ab5ad0000"], "transaction_ret": [{}]}
+comptroller.getAllMarkets {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000180000000000000000000000002c7c9963111905d29eb8da37d28b0f53a7bb5c28000000000000000000000000ea09611b57e89d67fbb33a516eb90508ca95a3e50000000000000000000000006ef7c4870977c6a2543b0e8cf4f659af883c96dc0000000000000000000000004434beca3ac7d
+getUnderlyingPrice jTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000033b2e3c9fd0803ce8000000"], "transaction_ret": [{}]}
+getUnderlyingPrice jUSDT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000ba993797641ccce65800000"], "transaction_ret": [{}]}
+getUnderlyingPrice jUSDD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000cd2acf492d800"], "transaction_ret": [{}]}
+getUnderlyingPrice jUSD1 {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000cd2acf492d800"], "transaction_ret": [{}]}
+getUnderlyingPrice jTUSD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000cd2acf492d800"], "transaction_ret": [{}]}
+getUnderlyingPrice jwstUSDT {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000e60177ff3caa9"], "transaction_ret": [{}]}
+getUnderlyingPrice jsTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000004b9eacf356854"], "transaction_ret": [{}]}
+getUnderlyingPrice jBTC {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000001459bd23a5c49a3a22c9e00000"], "transaction_ret": [{}]}
+getUnderlyingPrice jWBTC {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000001459bd23a5c49a3a22c9e00000"], "transaction_ret": [{}]}
+getUnderlyingPrice jETH {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000048bea9734df3ea00"], "transaction_ret": [{}]}
+getUnderlyingPrice jETHB {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000048bea9734df3ea00"], "transaction_ret": [{}]}
+getUnderlyingPrice jSUN {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000002a35ab906400"], "transaction_ret": [{}]}
+getUnderlyingPrice jJST {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000020b682c3b2800"], "transaction_ret": [{}]}
+getUnderlyingPrice jWIN {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000003082fe68ad28fe480000"], "transaction_ret": [{}]}
+getUnderlyingPrice jBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000053ac49c0"], "transaction_ret": [{}]}
+getUnderlyingPrice jNFT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000001f36d48947e5ec0000"], "transaction_ret": [{}]}
+getUnderlyingPrice jHTX {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000011575a9c0"], "transaction_ret": [{}]}
+getUnderlyingPrice jU {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000cccbc1b08b000"], "transaction_ret": [{}]}
+getUnderlyingPrice jUSDCOLD {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000a87e03bf57a373dbe400000"], "transaction_ret": [{}]}
+getUnderlyingPrice jUSDDOLD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000cd2acf492d800"], "transaction_ret": [{}]}
+getUnderlyingPrice jBUSDOLD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000cd2acf492d800"], "transaction_ret": [{}]}
+getUnderlyingPrice jSUNOLD {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000a4e1a62c06a000"], "transaction_ret": [{}]}
+getUnderlyingPrice jUSDJ {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000584a08e43e000"], "transaction_ret": [{}]}
+getUnderlyingPrice jWBTT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000001294426864cd62f600000"], "transaction_ret": [{}]}
+getAllMarkets raw {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000180000000000000000000000002c7c9963111905d29eb8da37d28b0f53a7bb5c28000000000000000000000000ea09611b57e89d67fbb33a516eb90508ca95a3e50000000000000000000000006ef7c4870977c6a2543b0e8cf4f659af883c96dc0000000000000000000000004434beca3ac7d
+markets jTRX {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000a688906bd8b00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000d12f0c4c6000"], "transaction_ret": [{}]}
+cfGuardianMarket jTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jUSDT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000a688906bd8b00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jUSDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000b5e620f48000"], "transaction_ret": [{}]}
+cfGuardianMarket jUSDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jUSDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jUSDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jUSDD {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000bcbce7f1b1500000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jUSDD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000084595161401484a000000"], "transaction_ret": [{}]}
+cfGuardianMarket jUSDD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jUSDD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jUSDD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jUSD1 {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jUSD1 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000211654585005212800000"], "transaction_ret": [{}]}
+cfGuardianMarket jUSD1 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jUSD1 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jUSD1 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+markets jTUSD {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000a688906bd8b00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jTUSD {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000001a784379d99db42000000"], "transaction_ret": [{}]}
+cfGuardianMarket jTUSD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jTUSD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jTUSD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jwstUSDT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000a688906bd8b00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jwstUSDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000069e10de76676d0800000"], "transaction_ret": [{}]}
+cfGuardianMarket jwstUSDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jwstUSDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jwstUSDT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+markets jsTRX {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000a688906bd8b00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jsTRX {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000001e70b3ff53dbc25800000"], "transaction_ret": [{}]}
+cfGuardianMarket jsTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jsTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jsTRX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jBTC {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000a688906bd8b00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jBTC {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000002540be400"], "transaction_ret": [{}]}
+cfGuardianMarket jBTC {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jBTC {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jBTC {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jWBTC {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000a688906bd8b00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jWBTC {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000001dcd6500"], "transaction_ret": [{}]}
+cfGuardianMarket jWBTC {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jWBTC {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jWBTC {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jETH {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000a688906bd8b00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jETH {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000001b1ae4d6e2ef500000"], "transaction_ret": [{}]}
+cfGuardianMarket jETH {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jETH {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jETH {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jETHB {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jETHB {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+cfGuardianMarket jETHB {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jETHB {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jETHB {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+markets jSUN {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000006f05b59d3b200000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jSUN {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000021ea16741ed20ec9000000"], "transaction_ret": [{}]}
+cfGuardianMarket jSUN {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jSUN {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jSUN {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jJST {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000853a0d2313c00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jJST {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000005df7bc56f7bca5d800000"], "transaction_ret": [{}]}
+cfGuardianMarket jJST {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jJST {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jJST {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jWIN {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000006f05b59d3b200000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jWIN {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000071afd498d0000"], "transaction_ret": [{}]}
+cfGuardianMarket jWIN {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jWIN {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jWIN {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jBTT {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000006f05b59d3b200000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000002e72b8a77955336b870000000"], "transaction_ret": [{}]}
+cfGuardianMarket jBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jNFT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000853a0d2313c00000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jNFT {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000f5232269808000"], "transaction_ret": [{}]}
+cfGuardianMarket jNFT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jNFT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jNFT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jHTX {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000006f05b59d3b200000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jHTX {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000001027e72f1f12813088000000"], "transaction_ret": [{}]}
+cfGuardianMarket jHTX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jHTX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jHTX {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jU {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000b1a2bc2ec5000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jU {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000422ca8b0a00a425000000"], "transaction_ret": [{}]}
+cfGuardianMarket jU {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jU {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+mintPaused jU {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+markets jUSDCOLD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jUSDCOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+cfGuardianMarket jUSDCOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jUSDCOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jUSDCOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+markets jUSDDOLD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jUSDDOLD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000a56fa5b99019a5c8000000"], "transaction_ret": [{}]}
+cfGuardianMarket jUSDDOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jUSDDOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jUSDDOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+markets jBUSDOLD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jBUSDOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+cfGuardianMarket jBUSDOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+borrowPaused jBUSDOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jBUSDOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+markets jSUNOLD {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jSUNOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+cfGuardianMarket jSUNOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jSUNOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jSUNOLD {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+markets jUSDJ {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jUSDJ {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+cfGuardianMarket jUSDJ {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jUSDJ {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jUSDJ {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+markets jWBTT {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowCaps jWBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+cfGuardianMarket jWBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000000"], "transaction_ret": [{}]}
+borrowPaused jWBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+mintPaused jWBTT {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000001"], "transaction_ret": [{}]}
+gov.state 44 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000007"], "transaction_ret": [{}]}
+gov.state 43 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000007"], "transaction_ret": [{}]}
+gov.state 42 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000007"], "transaction_ret": [{}]}
+gov.state 41 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000007"], "transaction_ret": [{}]}
+gov.state 40 {"http": 200, "result": {"result": true}, "constant_result": ["0000000000000000000000000000000000000000000000000000000000000007"], "transaction_ret": [{}]}
+gov.proposalCount2 {"http": 200, "result": {"result": true}, "constant_result": ["000000000000000000000000000000000000000000000000000000000000002c"], "transaction_ret": [{}]}
+comptroller.borrowCapGuardian {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000076b5c8429b78a38643e5ff9a94b4ca10c1efd867"], "transaction_ret": [{}]}
+comptroller.pauseGuardian {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000076b5c8429b78a38643e5ff9a94b4ca10c1efd867"], "transaction_ret": [{}]}
+comptroller.collateralFactorGuardian {"http": 200, "result": {"result": true}, "constant_result": ["00000000000000000000000076b5c8429b78a38643e5ff9a94b4ca10c1efd867"], "transaction_ret": [{}]}
+DONE2
